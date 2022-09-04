@@ -1,7 +1,7 @@
 
 <!-- # Theory -->
 
-Note the following document is about the games design and is not requiered for playing.
+Note the following document is about the games design and is not required for playing.
 
 
 ## Motivation
@@ -29,7 +29,7 @@ The value of individual dice are: the threat potential against the king,
 the covered squares especially in the center and generally the dice value at current freedom of movement.
 Differentiating is more the parity (even or odd numbers) and less the reach,
 because high numbers can also attack in the near field (if they are not blocked).
-The ways to reach a square is the possibility to get the wanted value.
+The amount of ways to reach a square is the possibility to get the wanted value.
 The number of choices to change value is in average between two and three with a maximum of four,
 depending on the start value and freedom of movement.
 The count of odd values leads to disparity between the flanks.
@@ -37,7 +37,7 @@ The count of odd values leads to disparity between the flanks.
 ### Queen
 
 Requires tactical craftsmanship. Breaks the opponents defense,
-and has an advantage in the own through greater freedom of movement.
+and has an advantage in the own defense through greater freedom of movement.
 
 ### Rook
 

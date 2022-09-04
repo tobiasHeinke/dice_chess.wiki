@@ -24,7 +24,7 @@ The remaining first rank is filled with dice.
 Rooks are placed on D2 and E2.
 Dice value and rotation at start are random.
 
-![setup](/images/setup.png)
+![setup](https://user-images.githubusercontent.com/16977171/188330287-4372dd58-288b-45b5-b9f4-34ab70461de1.png)
 
 
 ## Start of the Game
@@ -35,7 +35,7 @@ If the sum is equal the lower value on D or E next to the king counts.
 
 ## Movement
 
-![moves](/images/moves.png)
+![moves](https://user-images.githubusercontent.com/16977171/188330285-cc1d1458-2bb0-4408-818d-320256242e6b.png)
 
 ### King
 
@@ -50,9 +50,9 @@ Squares are only allowed to be entered once a turn.
 With the last move of a turn they capture other pieces that occupy the same square.
 
 <table><tbody><tr><td>
-   <img src="/images/move_steps.png" alt="move_steps">
+   <img src="https://user-images.githubusercontent.com/16977171/188330282-20de7d56-7b66-424d-b1f5-61f2ea8c1cb7.png" alt="move_steps"/>
 </td><td>
-   <img src="/images/move_rotation.png" alt="move_rotation">
+   <img src="https://user-images.githubusercontent.com/16977171/188330280-ff1f5e5b-bf57-4ffe-bee4-6df8368a7f73.png" alt="move_rotation"/>
 </td></tr><tr><td>
    Dice steps.
 </td><td>
@@ -72,9 +72,9 @@ They move one square along a rank or file.
 Pieces are not allowed to be leaped.
 
 <table><tbody><tr><td>
-   <img src="/images/map.png" alt="map">
+   <img src="https://user-images.githubusercontent.com/16977171/188330276-5aff050d-1e60-4a8f-948c-94f62dea47cc.png" alt="map"/>
 </td><td>
-   <img src="/images/map_move.png" alt="map_move">
+   <img src="https://user-images.githubusercontent.com/16977171/188330277-7435738d-b7a3-4db9-b4ee-0f25f6c0ceab.png" alt="map_move"/>
 </td></tr><tr><td>
    Attack and defense relations.
 </td><td>
