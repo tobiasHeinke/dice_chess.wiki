@@ -18,8 +18,8 @@ The player who captures the king wins.
 
 ## Setup
 
-The Kings are placed on D1 and E1 respectively.
-Queens are marked dice next to the king (E1, D1).
+The Kings are placed on D1 and E8 respectively.
+Queens are marked dice next to the king (E1, D8).
 The remaining first rank is filled with dice.
 Rooks are placed on D2 and E2.
 Dice value and rotation at start are random.
